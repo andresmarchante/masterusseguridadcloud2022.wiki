@@ -18,10 +18,10 @@
    - Ejercicio 1. https://213.236.4.181:16444/index.php/s/RtKWSLVfO5bxWMG
    - Ejercicio 2. https://213.236.4.181:16444/index.php/s/0dezazIxK6XWfg3
    - Ejercicio 3. https://213.236.4.181:16444/index.php/s/K7lflKCEwk0fIb3
-   - Ejercicio 4. https://213.236.4.181:16444/index.php/s/K7lflKCEwk0fIb3
+   - Ejercicio 4. https://213.236.4.181:16444/index.php/s/3Xl7xvjzQ91XzDT
 - Práctica 2.
    - Ejercicio 1. https://213.236.4.181:16444/index.php/s/g6ZocsJa4xa8xyt
-   - Ejercicio 2. https://213.236.4.181:16444/index.php/s/g6ZocsJa4xa8xyt
+   - Ejercicio 2. https://213.236.4.181:16444/index.php/s/s0MtOVQTNQV9PRP
    - Ejercicio 3. https://213.236.4.181:16444/index.php/s/P0sTj66HQl6AJo7
    - Ejercicio 4. https://213.236.4.181:16444/index.php/s/veGMay6m7PYkk7C
    - Ejercicio 5. https://213.236.4.181:16444/index.php/s/5eSq4PkkvDcNvlX
@@ -31,8 +31,8 @@
 - Seminario sobre tecnología Cloud. 26/5/22. https://213.236.4.181:16444/index.php/s/wensNH1hxutiUlN
 - Clase 1. Teoría. 27/05/22.
   - Bloque 0. Intro. https://213.236.4.181:16444/index.php/s/FjxyWZSCh7A9TXY
-  - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/FjxyWZSCh7A9TXY
-  - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/FjxyWZSCh7A9TXY
+  - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/MH24ux0vAgkIZ6c
+  - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/RONrZQ0J6o7OhOg
 - Clase 2. Teoría. 28/05/22.
   - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tGHHSO2s2GQTDOd
   - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/4mKn5Ypa42PbYXR
