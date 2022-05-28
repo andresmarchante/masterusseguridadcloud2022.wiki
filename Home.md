@@ -51,5 +51,5 @@
 # algunas credenciales importantes para las prácticas:
 
  - credenciales del usuario del desktop de salto (la puede pedir al abrir el navegador Chrome): lab-client
- - pin de conexión al escritorio de salto: 062021
+ - pin de conexión al escritorio de salto: 062022
 
